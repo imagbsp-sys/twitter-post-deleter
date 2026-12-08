@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local sessions, reports, and secrets
+.env
+*.local
+cleanup_report.md
+reports/
+.twitter_post_deleter_profile/
+
+# macOS
+.DS_Store
